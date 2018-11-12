@@ -1,6 +1,7 @@
 ##### zh-doc
 
-* [MAgent_BRIEF_DOC](https://github.com/DailinH/MAgent/wiki/MAgent_BRIEF_DOC)
+* [目录结构](https://github.com/DailinH/MAgent/wiki/目录结构)
+* [参数设置](https://github.com/DailinH/MAgent/wiki/参数设置)
 
 ##### up-to-date dev log
 
