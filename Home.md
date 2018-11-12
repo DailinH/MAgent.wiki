@@ -1,6 +1,6 @@
-# MAgent wiki
+> This project is based on [MAgent](https://github.com/geek-ai/MAgent) developed by geek-ai
 
-## Contents:
+## Contents
 
 ### document in Chinese(file structure)
 
@@ -8,5 +8,7 @@
 
 ### up-to-date dev log
 
-* [Dailin H - dev log](https://github.com/DailinH/MAgent/wiki/Log(DailinH))
-* [Song0118 - dev log](https://github.com/DailinH/MAgent/wiki/Log(Song0118))
+[Dailin H - dev log](https://github.com/DailinH/MAgent/wiki/Log(DailinH))
+
+[Song0118 - dev log](https://github.com/DailinH/MAgent/wiki/Log(Song0118))
+
