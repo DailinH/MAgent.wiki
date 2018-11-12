@@ -4,11 +4,11 @@
 
 ### document in Chinese(file structure)
 
-[MAgent_BRIEF_DOC](https://github.com/DailinH/MAgent/wiki/MAgent_BRIEF_DOC)
+[目录结构](https://github.com/DailinH/MAgent/wiki/目录结构)  
+[参数设置](https://github.com/DailinH/MAgent/wiki/参数设置)  
 
 ### up-to-date dev log
 
-[Dailin H - dev log](https://github.com/DailinH/MAgent/wiki/Log(DailinH))
-
+[Dailin H - dev log](https://github.com/DailinH/MAgent/wiki/Log(DailinH))  
 [Song0118 - dev log](https://github.com/DailinH/MAgent/wiki/Log(Song0118))
 
