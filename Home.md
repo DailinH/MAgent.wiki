@@ -12,3 +12,6 @@
 [Dailin H - dev log](https://github.com/DailinH/MAgent/wiki/Log(DailinH))  
 [Song0118 - dev log](https://github.com/DailinH/MAgent/wiki/Log(Song0118))
 
+### readings
+[about a2c](https://github.com/DailinH/MAgent/wiki/a2c)  
+[follow-up research](https://github.com/DailinH/MAgent/wiki/follow-up)
